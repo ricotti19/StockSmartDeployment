@@ -1,5 +1,4 @@
-## Not main repo. Only for auto-deployment on Railway as I make edits
+## Not main repo. OG is https://github.com/htreleaventx/StockSmart
 
 CS 4347 Project
 
-OG Repo credit- https://github.com/htreleaventx/StockSmart
